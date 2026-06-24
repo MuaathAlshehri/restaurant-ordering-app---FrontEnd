@@ -1,0 +1,61 @@
+body{
+    font-family: "Smythe", system-ui;
+    margin: 0;
+}
+
+.header-img{
+    width: 100%;
+    height: 280px;
+}
+
+.types-food{
+    margin: 50px auto;
+    width: 80%;
+}
+
+.meal{
+    border-bottom: 2px solid #D2D2D2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 0 ;
+    color: #000000;
+    font-weight: 400;
+}
+
+
+.meal img{
+    width: 150px;
+    height: 150;
+}
+
+.meal button {
+    background-color: white;
+    border-radius: 50%;
+    border: 1.5px solid #DEDEDE;
+    width: 80px;
+    height: 80px;
+}
+
+.info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+}
+
+.meal-details span{
+    font-size: 26px;
+    color: #8B8B8B;
+    margin: 10px;
+} 
+
+.meal-details h1{
+    font-size: 30px;
+    margin: 10px;
+}
+
+.meal-details p{
+    font-size: 28px;
+    margin: 10px;
+} 
