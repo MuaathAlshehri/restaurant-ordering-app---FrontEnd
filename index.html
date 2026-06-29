@@ -7,52 +7,78 @@
         <link href="https://fonts.googleapis.com/css2?family=Smythe&display=swap" rel="stylesheet">
     </head>
     <body>
-        <header class="header">
-            <img class="header-img" src="images/image.png">
+        <header class="poster">
+            <img src="images/image.png">
         </header>
-        <main class="types-food">
-            
+        <main class="menu">
             <div class="meal">
-                    <div class="info">
-                        <img src="images/pizza.jpeg">
-                        <div class="meal-details">
-                            <h1>Pizza</h1>
-                            <span>pepperoni,mushrom,mozarella</span>
-                            <p>$14</p>
-                        </div>
+                <div class="pizza">
+                    <img src="images/pizza.jpeg">
+                    <div class="meal-detail">
+                        <p>Pizza</p>
+                        <span>pepperoni,mushrom,mozarella</span>
+                        <p>$14</p>
                     </div>
-                    <button>+</button>
+                </div>
+                <button class="btn-pizza">+</button>
+                <div class="pressed-btn-pizza hidden-pizza">
+                    <button class="plus-pizza">+</button>
+                    <p>1</p>
+                    <button class="minus-pizza">-</button>
                 </div>
             </div>
+            <hr>
             <div class="meal">
-                    <div class="info">
-                        <img src="images/Berger.jpeg">
-                        <div class="meal-details">
-                            <h1>Hamburger</h1>
-                            <span>beef, cheese, lettuce</span>
-                            <p>$12</p>
-                        </div>
+                <div class="burger">
+                    <img src="images/Berger.jpeg">
+                    <div class="meal-detail">
+                        <p>Hamburger</p>
+                        <span>beef, cheese, lettuce</span>
+                        <p>$12</p>
                     </div>
-                    <button>+</button>
+                </div>
+                <button class="btn-burger">+</button>
+                <div class="pressed-btn-burger hidden-burger">
+                    <button class="plus-berger">+</button>
+                    <p>1</p>
+                    <button class="minus-berger">-</button>
                 </div>
             </div>
+            <hr>
             <div class="meal">
-                    <div class="info">
-                        <img src="images/Soda.jpeg">
-                        <div class="meal-details">
-                            <h1>soda</h1>
-                            <span>Pepsi, 7 UP, Mirinda</span>
-                            <p>$12</p>
-                        </div> 
+                <div class="soda">
+                    <img src="images/Soda.jpeg">
+                    <div class="meal-detail">
+                        <p>Soda</p>
+                        <span>pepsi, 7UP, water, dio</span>
+                        <p>$12</p>
                     </div>
-                    <button>+</button>
+                </div>
+                <button class="btn-soda">+</button>
+                <div class="pressed-btn-soda hidden-soda">
+                    <button class="plus-soda">+</button>
+                    <p>1</p>
+                    <button class="minus-soda">-</button>
+                </div>
             </div>
-            
-
-
+            <hr>
         </main>
-        
-
+        <section class="order">
+            <h1>Your order</h1>
+            <div class="order-details">
+                <div class="order-name">
+                    <p>Pizza</p>
+                    <button>remove</button>
+                </div>
+                <p>$14</p>
+            </div>
+            <hr>
+            <div class="price">
+                <p>Total price :</p>
+                <p>$14</p>
+            </div>
+            <button class="complete-order">Complete order</button>
+        </section>
         <script src="index.js"></script>
     </body>
 </html>
