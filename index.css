@@ -32,8 +32,8 @@ body{
 }
 
 
-.btn-pizza , .btn-burger , .btn-soda{
-    display: none;
+.add-btn{
+    display: inline;
     border: 1.5px solid #DEDEDE;
     background-color: white;
     color: black;
@@ -56,7 +56,7 @@ body{
     color: #8B8B8B;
 }
 
-.pressed-btn-soda , .pressed-btn-burger , .pressed-btn-pizza{
+.quantity-control{
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -69,24 +69,17 @@ body{
     padding: 0px 10px;
 }
 
-.pressed-btn-soda button, .pressed-btn-burger button, .pressed-btn-pizza button{
+.quantity-control button{
     background-color: white;
     border: none;
     font-size: 30px;
 }
 
 
-.hidden-soda{
-    display: flex;
+.hidden{
+    display: none;
 }
 
-.hidden-burger{
-    display: flex;
-}
-
-.hidden-pizza{
-    display: flex;
-}
 
 .order{
     width: 80%;
@@ -109,7 +102,6 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     margin: 0;
 }
 

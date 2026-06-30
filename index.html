@@ -11,7 +11,7 @@
             <img src="images/image.png">
         </header>
         <main class="menu">
-            <div class="meal">
+            <div class="meal" data-id="1">
                 <div class="pizza">
                     <img src="images/pizza.jpeg">
                     <div class="meal-detail">
@@ -20,15 +20,15 @@
                         <p>$14</p>
                     </div>
                 </div>
-                <button class="btn-pizza">+</button>
-                <div class="pressed-btn-pizza hidden-pizza">
-                    <button class="plus-pizza">+</button>
-                    <p>1</p>
-                    <button class="minus-pizza">-</button>
+                <button class="add-btn">+</button>
+                <div class="quantity-control hidden">
+                    <button class="plus-btn" >+</button>
+                    <p class="quantity">1</p>
+                    <button class="minus-btn">-</button>
                 </div>
             </div>
             <hr>
-            <div class="meal">
+            <div class="meal" data-id="2">
                 <div class="burger">
                     <img src="images/Berger.jpeg">
                     <div class="meal-detail">
@@ -37,15 +37,15 @@
                         <p>$12</p>
                     </div>
                 </div>
-                <button class="btn-burger">+</button>
-                <div class="pressed-btn-burger hidden-burger">
-                    <button class="plus-berger">+</button>
-                    <p>1</p>
-                    <button class="minus-berger">-</button>
+                <button class="add-btn">+</button>
+                <div class="quantity-control hidden">
+                    <button class="plus-btn">+</button>
+                    <p class="quantity">1</p>
+                    <button class="minus-btn">-</button>
                 </div>
             </div>
             <hr>
-            <div class="meal">
+            <div class="meal" data-id="3">
                 <div class="soda">
                     <img src="images/Soda.jpeg">
                     <div class="meal-detail">
@@ -54,23 +54,19 @@
                         <p>$12</p>
                     </div>
                 </div>
-                <button class="btn-soda">+</button>
-                <div class="pressed-btn-soda hidden-soda">
-                    <button class="plus-soda">+</button>
-                    <p>1</p>
-                    <button class="minus-soda">-</button>
+                <button class="add-btn">+</button>
+                <div class="quantity-control hidden">
+                    <button class="plus-btn">+</button>
+                    <p class="quantity">1</p>
+                    <button class="minus-btn">-</button>
                 </div>
             </div>
             <hr>
         </main>
         <section class="order">
             <h1>Your order</h1>
-            <div class="order-details">
-                <div class="order-name">
-                    <p>Pizza</p>
-                    <button>remove</button>
-                </div>
-                <p>$14</p>
+            <div id="orders-show">
+
             </div>
             <hr>
             <div class="price">
@@ -79,6 +75,6 @@
             </div>
             <button class="complete-order">Complete order</button>
         </section>
-        <script src="index.js"></script>
+        <script src="index.js" type="module"></script>
     </body>
 </html>
