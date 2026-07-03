@@ -71,9 +71,24 @@
             <hr>
             <div class="price">
                 <p>Total price :</p>
-                <p>$14</p>
+                <p id="total-price">$0</p>
             </div>
-            <button class="complete-order">Complete order</button>
+            <button class="complete-order" id="complete-btn">Complete order</button>
+        </section>
+        <div class="overlay hidden"></div>
+        <section class="pay-details hidden">
+                <h1>Enter card details</h1>
+                <form class="pay-form">
+                    <label for="holderName"></label>
+                    <input id="holderName" name="holderName" type="text" placeholder="Enter your name" required pattern="[A-Za-z ]+">
+
+                    <label for="cardNumber"></label>
+                    <input id="cardNumber" name="cardNumber" type="number" placeholder="Enter card number" minlength="16" maxlength="16" required>
+
+                    <label for="cvv"></label>
+                    <input id="cvv" name="cvv" type="password" placeholder="Enter CVV" minlength="3" maxlength="3" required>
+                    <button class="submit-order" type="submit">Submit</button>
+                </form>
         </section>
         <script src="index.js" type="module"></script>
     </body>

@@ -1,6 +1,7 @@
 body{
     margin: 0;
     font-family: "Smythe", system-ui;
+    position: relative;
 }
 
 .poster{
@@ -137,4 +138,62 @@ body{
     padding: 50px 0;
     color: white;
 }
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+}
+
+.pay-details{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1.5px solid black;
+    background-color: white;
+    width: 25%;
+    text-align: center;
+    height: 600px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 1000px rgba(0, 0, 0, 1);
+    z-index: 10;
+}
+
+.pay-details h1{
+    margin-top: 60px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.pay-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 60px auto;
+    width: 80%;
+    padding: 0;
+}
+
+.pay-form input{
+    height: 60px;
+    text-align: center;
+    font-size: 25px;
+    border: 1.5px solid #757575;
+    border-radius: 10px;
+}
+
+.submit-order{
+    margin: 50px 0 ;
+    border: none;
+    border-radius: 15px;
+    height: 85px;
+    font-size: 25px;
+    background-color: #16DB99;
+    color: white;
+}
+
+
+
 
